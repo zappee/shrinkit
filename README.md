@@ -7,6 +7,8 @@
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/shrinkit/) ⭐⭐
 
+**👉 Check out the [Shrinkit](https://zappee.github.io/opensource/automation/shrinkit) project website 👈**
+
 <a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 **Shrinkit** is a collection of lightweight automation tools designed to drastically reduce the size of media files (images and videos) taken on your mobile phone, making them easier to store, share, and back up without sacrificing noticeable quality.
